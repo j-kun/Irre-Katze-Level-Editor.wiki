@@ -34,3 +34,24 @@ Objects which do not fall.
 Special objects like the start, end and empty field, explosives and some magical toys.
 
 Below each object (in the menu) is a number or a symbol (you can switch which is displayed by pressing `F1` or `F2`. As long as you keep `F1` or `F2` pressed the corresponding numbers or symbols are also displayed on the field). These are the symbols which are written to the afg-file to remember the placed objects and their corresponding (Ascii-)codes. You can insert an object via the keyboard by simply typing the corresponding symbol or by pressing `Enter` + code + `Enter`.
+
+## Deleting objects
+After selecting the fields where the object shall be removed either insert an empty field (`!` = `33`) or press `Delete`.
+
+## Information to the objects
+> WARNING: these may be spoilers. An important part of the game is experimenting with the objects to learn how they behave.
+
+Nevertheless you can't know every detail of every object by heart so for making the creation of levels easier it's very useful to have a hint which object has which properties.
+
+With View > Movability Indicators (`F3`) the objects in the menu get a background indicating how the objects behave.
+
+The pattern gives information whether the objects can move due to gravity:
+- Vertical Lines: The object can fall down.
+- Horizontal Lines: The object can *not* move on it's own.
+
+The color gives information whether the cat can move an object by pushing it:
+- lime green: The object is movable.
+- yellow green: The object is eatable.
+- DarkOrange3: The object is *not* movable.
+- red: The object will kill you if you try to touch it.
+- blue: No information available.
