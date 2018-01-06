@@ -1,5 +1,3 @@
-__TOC__
-
 # Using the level editor
 When the level editor starts a new, empty level is opened. You can directly start editing this level.
 Alternatively you can open an existing level with File > Open...
