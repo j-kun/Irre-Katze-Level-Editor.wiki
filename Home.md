@@ -59,3 +59,6 @@ The color gives information whether the cat can move an object by pushing it:
 
 ### Status bar
 At the bottom of the window is a status bar which on it's right gives you some information on the selected object.
+
+### Tooltips
+If you have [tooltips installed](https://github.com/j-kun/Irre-Katze-Level-Editor#tool-tips) you get information on an object by hovering the cursor over the object in the menu at the top of the window.
