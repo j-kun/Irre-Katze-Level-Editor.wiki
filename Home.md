@@ -74,18 +74,30 @@ You can set all three colors at once by typing `Enter` + `bg=<letter>` + `Enter`
 If you do that the background for border fields will be set to `1<letter>`, the background for untouched fields to `2<letter>` and the background for touched field to `3<letter>`.
 
 
-# Setting the author
+## Setting the author
 Make a double click on the label `Author:` in the left part of the status bar at the bottom of the window. A dialog window will open where you can insert your name.
 
 You can open the same dialog window by typing `Enter` + `author` + `Enter`.
 
 You can set the author without opening the dialog window by typing `Enter` + `author=<name>` + `Enter`.
 
+
+## Sanity Check
+It is possible to run a sanity check with File > Check (`F12`).
+The results are displayed in a frame on the right.
+
+Red are errors which must be resolved.
+
+Orange are warnings which should *not* be ignored but need not be resolved in all cases.
+
+Please note that this check is *not* almighty. An absence of errors and warnings is *no* guarantee that the level is valid and solvable.
+
+
 ## Providing a solution
 Once you have finished the level you can record a solution which can be played in the original game (Helfer > Aufgabe lösen).
 
 Click Edit > Solution or press `F11`.
-If the level passes a sanity check the editor changes to the solution editor mode. 
+If the level passes the sanity check the editor changes to the solution editor mode. 
 You now have a different menu at the top of the window and a new frame at the right side which lists the step of the solution.
 
 You can move the cat around with the arrow buttons in the menu or the arrow keys on your keyboard. Each time you press the button a new step is added to your solution.
@@ -101,3 +113,4 @@ You can delete the last step above the cursor by pressing `Backspace` and the ne
 You can move the cursor at which step you currently are in the solution with `w`, `a`, `s`, `d` or by clicking between two steps in the frame on the right.
 
 You can still change the [background](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Home/_edit#changing-the-background) or [author](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Home/_edit#setting-the-author) as described above.
+
