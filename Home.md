@@ -62,3 +62,13 @@ At the bottom of the window is a status bar which on it's right gives you some i
 
 ### Tool tips
 If you have [tool tips install](https://github.com/j-kun/Irre-Katze-Level-Editor#tool-tips)ed you get information on an object by hovering the cursor over the object in the menu at the top of the window.
+
+
+## Changing the background
+In the menu at the top of the window the three right most tabs can be used to change the background.
+You need to select three different backgrounds, one for the border, one for fields which have been touched (which the cat has visited or which have been activated by falling objects or explosions) and one for untouched fields.
+
+Although there is a default mapping which background is used for what, any background can be used for any of the field states by making a right click on the desired background in the menu.
+
+You can set all three colors at once by typing `Enter` + `bg=<letter>` + `Enter` (where `<letter>` is a single lower case letter ranging from `a` to `q`).
+If you do that the background for border fields will be set to `1<letter>`, the background for untouched fields to `2<letter>` and the background for touched field to `3<letter>`.
