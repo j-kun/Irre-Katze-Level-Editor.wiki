@@ -18,7 +18,7 @@ With the keyboard you can select a field or move the current selection using the
 - `Control`: move the selection (the cursors, not the fields) as far as possible in that direction
 
 ## Inserting Objects
-After selecting the fields where an object shall be inserted, insert the object by either clicking on the object in the menu above the level or via the keyboard (see below).
+After selecting the fields where an object shall be inserted, insert the object by either clicking on the object in the menu at the top of the window or via the keyboard (see below).
 
 The objects in the menu are divided into different categories:
 - To Eat: 
@@ -38,11 +38,12 @@ Below each object (in the menu) is a number or a symbol (you can switch which is
 ## Deleting objects
 After selecting the fields where the object shall be removed either insert an empty field (`!` = `33`) or press `Delete`.
 
-## Information to the objects
+## Properties of the objects
 > WARNING: these may be spoilers. An important part of the game is experimenting with the objects to learn how they behave.
 
 Nevertheless you can't know every detail of every object by heart so for making the creation of levels easier it's very useful to have a hint which object has which properties.
 
+### Movability Indicators in the Background
 With View > Movability Indicators (`F3`) the objects in the menu get a background indicating how the objects behave.
 
 The pattern gives information whether the objects can move due to gravity:
@@ -55,3 +56,6 @@ The color gives information whether the cat can move an object by pushing it:
 - DarkOrange3: The object is *not* movable.
 - red: The object will kill you if you try to touch it.
 - blue: No information available.
+
+### Status bar
+At the bottom of the window is a status bar which on it's right gives you some information on the selected object.
