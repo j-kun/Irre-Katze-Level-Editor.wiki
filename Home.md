@@ -80,3 +80,24 @@ Make a double click on the label `Author:` in the left part of the status bar at
 You can open the same dialog window by typing `Enter` + `author` + `Enter`.
 
 You can set the author without opening the dialog window by typing `Enter` + `author=<name>` + `Enter`.
+
+## Providing a solution
+Once you have finished the level you can record a solution which can be played in the original game (Helfer > Aufgabe lösen).
+
+Click Edit > Solution or press `F11`.
+The level editor changes to the solution editor mode. 
+You have a different menu at the top of the window and another frame at the right side which lists the step of the solution.
+
+You can move the cat around with the arrow buttons in the menu or the arrow keys on your keyboard. Each time you press the button a new step is added to your solution.
+
+I have *not* reimplemented the game logic therefore the only thing moving is the cat. The objects will not fall and it will not be detected if the cat would die.
+This means also that jumps caused by helium or pipes must be inserted manually with the buttons in the menu or by typing `b` or `X` (which are the corresponding symbols for those objects, see section [Inserting Objects](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Home/_edit#inserting-objects)).
+
+For a jump caused by smoking a pipe that's all the information that is needed. 
+For a jump caused by stepping on a helium molecule a dialog opens asking for the number of fields which the cat flies upward.
+
+You can delete the last step above the cursor by pressing `Backspace` and the next step below the cursor by pressing `Delete`. Alternatively you can use the buttons in the menu.
+
+You can move the cursor at which step you currently are in the solution with `w`, `a`, `s`, `d` or by clicking between two steps in the frame on the right.
+
+You can still change the [background](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Home/_edit#changing-the-background) or [author](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Home/_edit#setting-the-author) as described above.
