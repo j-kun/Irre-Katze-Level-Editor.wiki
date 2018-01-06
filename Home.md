@@ -72,3 +72,11 @@ Although there is a default mapping which background is used for what, any backg
 
 You can set all three colors at once by typing `Enter` + `bg=<letter>` + `Enter` (where `<letter>` is a single lower case letter ranging from `a` to `q`).
 If you do that the background for border fields will be set to `1<letter>`, the background for untouched fields to `2<letter>` and the background for touched field to `3<letter>`.
+
+
+# Setting the author
+Make a double click on the label `Author:` in the left part of the status bar at the bottom of the window. A dialog window will open where you can insert your name.
+
+You can open the same dialog window by typing `Enter` + `author` + `Enter`.
+
+You can set the author without opening the dialog window by typing `Enter` + `author=<name>` + `Enter`.
