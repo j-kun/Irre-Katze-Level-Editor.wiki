@@ -86,7 +86,7 @@ Once you have finished the level you can record a solution which can be played i
 
 Click Edit > Solution or press `F11`.
 If the level passes a sanity check the editor changes to the solution editor mode. 
-You now have a different menu at the top of the window and another frame at the right side which lists the step of the solution.
+You now have a different menu at the top of the window and a new frame at the right side which lists the step of the solution.
 
 You can move the cat around with the arrow buttons in the menu or the arrow keys on your keyboard. Each time you press the button a new step is added to your solution.
 
