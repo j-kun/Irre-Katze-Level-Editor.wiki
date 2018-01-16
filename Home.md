@@ -115,6 +115,14 @@ You can move the cursor at which step you currently are in the solution with `w`
 You can still change the [background](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Home/_edit#changing-the-background) or [author](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Home/_edit#setting-the-author) as described above.
 
 
+## Notes
+If you want to write down short comments like todo flags or why you have done something different than initially planned you can open the notes frame with View > Notes (F10).
+
+If a level has notes attached the notes frame will be opened automatically when opening the level.
+
+The notes are *not* visible in the game itself.
+
+
 # Playing your own level
 In order to play the level you need the original game, see [README.md](https://github.com/j-kun/Irre-Katze-Level-Editor#irre-katze-level-editor).
 
