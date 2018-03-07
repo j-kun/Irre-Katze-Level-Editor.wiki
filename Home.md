@@ -73,6 +73,8 @@ Although there is a default mapping which background is used for what, any backg
 You can set all three colors at once by typing `Enter` + `bg=<letter>` + `Enter` (where `<letter>` is a single lower case letter ranging from `a` to `q`).
 If you do that the background for border fields will be set to `1<letter>`, the background for untouched fields to `2<letter>` and the background for touched field to `3<letter>`.
 
+[New in v1.1.0] You can iterate all three colors at once by typing `Enter` + `bg++` + `Enter` or `Enter` + `bg--` + `Enter`.
+You can repeat the last command by pressing `Control+R`. This is not only true for `bg++` and `bg--` but for any valid command you have executed last via the command line which opens when pressing `Enter`.
 
 ## Setting the author
 Make a double click on the label `Author:` in the left part of the status bar at the bottom of the window. A dialog window will open where you can insert your name.
