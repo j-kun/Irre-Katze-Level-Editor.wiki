@@ -19,10 +19,11 @@ There are settings of the following data types:
 * color: a string (in either single or double quotes).
   Can be a [hexadecimal representation](http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/colors.html), a predefined name or `None`. Some predefined names are shown [here](https://wiki.tcl.tk/37701), [this link](https://www.tcl.tk/man/tcl/TkCmd/colors.htm) provides a longer list with the corresponding RGB values.
 * width: an integer number of characters
-* linewidth: an integer number of pixels
+* line width: an integer number of pixels
 * [format string](https://docs.python.org/3.4/library/string.html#format-string-syntax): a string in which wildcards will be replaced using the [str.format](https://docs.python.org/3.4/library/stdtypes.html#str.format) function.
+* separator: an arbitrary string which will be used to [join](https://docs.python.org/3.4/library/stdtypes.html#str.join) certain values
 
-
+# Settings
 Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
 
 * `check-after-save`
