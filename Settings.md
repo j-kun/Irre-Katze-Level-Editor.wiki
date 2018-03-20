@@ -22,6 +22,9 @@ There are settings of the following data types:
 * line width: an integer number of pixels
 * [format string](https://docs.python.org/3.4/library/string.html#format-string-syntax): a string in which wildcards will be replaced using the [str.format](https://docs.python.org/3.4/library/stdtypes.html#str.format) function.
 * separator: an arbitrary string which will be used to [join](https://docs.python.org/3.4/library/stdtypes.html#str.join) certain values
+* path: a string representing the path to a file or a directory. On a Windows system a raw string is useful here.
+* command: a tuple or list of strings with the command to be executed as first element and it's arguments following.
+  This will be passed (after replacing wildcards) to the [subprocess module](https://docs.python.org/3/library/subprocess.html).
 
 # Settings
 Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
