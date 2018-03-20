@@ -13,6 +13,16 @@ If you choose "Yes" changes made in the level editor are saved, overwriting chan
 
 This implies that when new settings are introduced they will automatically be added to your settings file (if `update-settings` is set to `True`) but when key of a setting is changed the outdated key will *not* be removed automatically. A non-existing setting does not cause any harm other than confusion and a waste of memory.
 
+# Datatypes
+There are settings of the following data types:
+* bool: either `True` or `False`
+* color: a string (in either single or double quotes).
+  Can be a [hexadecimal representation](http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/colors.html), a predefined name or `None`. Some predefined names are shown [here](https://wiki.tcl.tk/37701), [this link](https://www.tcl.tk/man/tcl/TkCmd/colors.htm) provides a longer list with the corresponding RGB values.
+* width: an integer number of characters
+* linewidth: an integer number of pixels
+* [format string](https://docs.python.org/3.4/library/string.html#format-string-syntax): a string in which wildcards will be replaced using the [str.format](https://docs.python.org/3.4/library/stdtypes.html#str.format) function.
+
+
 Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
 
 * `check-after-save`
