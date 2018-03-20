@@ -30,6 +30,7 @@ There are settings of the following data types:
 # Settings
 Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
 
+## Sanity Check Related Settings
 * `check-after-save`
 * `check-after-save-as`
 * `check-after-save-copy`
@@ -37,14 +38,21 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `check-and-ask-if-wrong-before-save-as`
 * `check-and-ask-if-wrong-before-save-copy`
 * `check-on-change-if-log-is-opened`
+
+## Colors
+### Background Colors
 * `color-background`
 * `color-background-active`
 * `color-background-command-entry`
 * `color-background-notes`
 * `color-background-selected`
 * `color-background-solution-selection`
+
+### Border/Highlight Ring Colors
 * `color-border-highlight`
 * `color-border-solution-selection`
+
+### Foreground/Text Colors
 * `color-text`
 * `color-text-active`
 * `color-text-command-entry`
@@ -54,48 +62,71 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `color-text-log-warning`
 * `color-text-notes`
 * `color-text-selected`
+
 * `color-text-solution-coordinate`
 * `color-text-solution-coordinate-invalid`
 * `color-text-solution-coordinate-invalid-selected`
 * `color-text-solution-coordinate-selected`
+
+## Commands to Open Settings
 * `command-open-settings-linux`
 * `command-open-settings-mac`
 * `command-open-settings-windows`
+
+## Cursor Appearance
 * `cursor-is-overlay-text-background-color-dominant`
 * `cursor-is-overlay-text-background-stipple-dominant`
 * `cursor-is-overlay-text-color-dominant`
+
 * `cursor-last-border-color`
 * `cursor-last-border-width`
 * `cursor-last-fill-color`
 * `cursor-last-fill-stipple`
+
 * `cursor-normal-border-color`
 * `cursor-normal-border-width`
 * `cursor-normal-fill-color`
 * `cursor-normal-fill-stipple`
+
 * `cursor-virtual-border-color`
 * `cursor-virtual-border-width`
 * `cursor-virtual-fill-color`
 * `cursor-virtual-fill-stipple`
+
+## Ribbon Tooltips
 * `object-description-format`
 * `object-description-property-format`
 * `object-description-property-separator`
+
+## Hints
 * `overlay-text-background-color`
 * `overlay-text-background-stipple`
 * `overlay-text-color`
+
+## Paths
 * `path-export-directory`
 * `path-export-filename`
 * `path-open-directory`
 * `path-open-filename`
 * `path-save-directory`
 * `path-save-filename`
+
+## Statusbar
+### Selection Information
 * `statusbar-selection-info-format`
 * `statusbar-selection-info-property-format`
 * `statusbar-selection-info-property-separator`
+
 * `statusbar-selection-info-tooltip-always`
+
 * `statusbar-selection-info-tooltip-format`
 * `statusbar-selection-info-tooltip-property-format`
 * `statusbar-selection-info-tooltip-property-separator`
+
+## Update Settings
 * `update-settings`
+
+## View
 * `view-movability-indicators`
 * `width-notes`
 * `width-selection-info`
