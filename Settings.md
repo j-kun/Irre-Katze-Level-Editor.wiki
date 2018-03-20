@@ -5,3 +5,82 @@ The configuration file is a python script defining a dict called `settings`.
 If your system is configured to execute python scripts instead of editing them you need to open the config file manually and change the command used to open the file. See the settings `command-open-settings-windows`, `command-open-settings-linux` or `command-open-settings-mac`.
 
 The config file is called `settings.py`. If you have the [appdirs](https://pypi.python.org/pypi/appdirs/1.2.0) module installed the config file will be created in the system specific standard location. Otherwise it will be located in the directory `py/config` (relative to the level editor's root directory).
+
+When the level editor starts it reads the settings dictionary from the config file (if existing) and adds all settings with their respective default values if they are not contained in the dictionary.
+Before closing the program and before opening the config file the dictionary is written back to the config file (if `update-settings` is set to `True`).
+When the config file should be written but it has been opened before a warning is displayed asking whether to overwrite the config file. If you choose "No" (the default) changes made by an external editor are preserved but changes possibly made in the level editor (like the save path) are discarded.
+If you choose "Yes" changes made in the level editor are saved, overwriting changes which may have been written by the external editor.
+
+This implies that when new settings are introduced they will automatically be added to your settings file (if `update-settings` is set to `True`) but when key of a setting is changed the outdated key will *not* be removed automatically. A non-existing setting does not cause any harm other than confusion and a waste of memory.
+
+Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
+
+* `check-after-save`
+* `check-after-save-as`
+* `check-after-save-copy`
+* `check-and-ask-if-wrong-before-save`
+* `check-and-ask-if-wrong-before-save-as`
+* `check-and-ask-if-wrong-before-save-copy`
+* `check-on-change-if-log-is-opened`
+* `color-background`
+* `color-background-active`
+* `color-background-command-entry`
+* `color-background-notes`
+* `color-background-selected`
+* `color-background-solution-selection`
+* `color-border-highlight`
+* `color-border-solution-selection`
+* `color-text`
+* `color-text-active`
+* `color-text-command-entry`
+* `color-text-entry`
+* `color-text-log-error`
+* `color-text-log-success`
+* `color-text-log-warning`
+* `color-text-notes`
+* `color-text-selected`
+* `color-text-solution-coordinate`
+* `color-text-solution-coordinate-invalid`
+* `color-text-solution-coordinate-invalid-selected`
+* `color-text-solution-coordinate-selected`
+* `command-open-settings-linux`
+* `command-open-settings-mac`
+* `command-open-settings-windows`
+* `cursor-is-overlay-text-background-color-dominant`
+* `cursor-is-overlay-text-background-stipple-dominant`
+* `cursor-is-overlay-text-color-dominant`
+* `cursor-last-border-color`
+* `cursor-last-border-width`
+* `cursor-last-fill-color`
+* `cursor-last-fill-stipple`
+* `cursor-normal-border-color`
+* `cursor-normal-border-width`
+* `cursor-normal-fill-color`
+* `cursor-normal-fill-stipple`
+* `cursor-virtual-border-color`
+* `cursor-virtual-border-width`
+* `cursor-virtual-fill-color`
+* `cursor-virtual-fill-stipple`
+* `object-description-format`
+* `object-description-property-format`
+* `object-description-property-separator`
+* `overlay-text-background-color`
+* `overlay-text-background-stipple`
+* `overlay-text-color`
+* `path-export-directory`
+* `path-export-filename`
+* `path-open-directory`
+* `path-open-filename`
+* `path-save-directory`
+* `path-save-filename`
+* `statusbar-selection-info-format`
+* `statusbar-selection-info-property-format`
+* `statusbar-selection-info-property-separator`
+* `statusbar-selection-info-tooltip-always`
+* `statusbar-selection-info-tooltip-format`
+* `statusbar-selection-info-tooltip-property-format`
+* `statusbar-selection-info-tooltip-property-separator`
+* `update-settings`
+* `view-movability-indicators`
+* `width-notes`
+* `width-selection-info`
