@@ -21,7 +21,7 @@ There are settings of the following data types:
   If it is a string it can be a [hexadecimal representation](http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/colors.html) or a predefined name. Some predefined names are shown [here](https://wiki.tcl.tk/37701), [this link](https://www.tcl.tk/man/tcl/TkCmd/colors.htm) provides a longer list with the corresponding RGB values.
   If it is `None` some value will be picked for you. Either a (system specific) default or the value of a related setting is inherited.
 * stipple: a string representing a [Tkinter Bitmap](http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/bitmaps.html) used to stipple a fill color. <br>
-  usually one of `'gray75'`, `'gray50'`, `'gray25'`, `'gray12'`, `''` <br>
+  usually one of  `''` (solid color), `'gray75'`, `'gray50'`, `'gray25'`, `'gray12'` <br>
   technically `'error'`, `'hourglass'`, `'info'`, `'questhead'`, `'question'`, `'warning'` are also possible
 * width: an integer number of characters
 * line width: an integer number of pixels
