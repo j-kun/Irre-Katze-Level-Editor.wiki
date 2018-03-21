@@ -1,3 +1,5 @@
+## Table of Contents
+
 * [About the game](https://github.com/j-kun/Irre-Katze-Level-Editor#about-the-game)
 
 * [Installing the level editor](https://github.com/j-kun/Irre-Katze-Level-Editor#installing-this-level-editor)
