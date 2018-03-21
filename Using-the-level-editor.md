@@ -17,10 +17,10 @@ With the keyboard you can select a field or move the current selection using the
 - `Control`: [since v2.0.0] create (if not existing) or move (if existing) a virtual cursor which can be used to select several non-adjacent fields. When releasing the `Control` button the virtual cursor will be replaced by a new real cursor. You can cancel selecting a field with a virtual cursor by pressing `Escape` before releasing the `Control` button. <br>
 [before 2.0.0] move the selection (the cursors, not the fields) as far as possible in that direction
 
-[since v2.0.0] You can press `End` before using the arrow keys (with any of the modifiers) to move or extend the selection as far as possible in the specified direction.
+[since v2.0.0] You can press `End` before using the arrow keys (with any of the modifiers) to move or extend the selection as far as possible in the specified direction. <br>
 [before v2.0.0] `End` selects the end field (a field with the object `[` = `91`) if existing or the field in the bottom right corner.
 
-[since v2.0.0] `Home` selects the field in the center. Actually, there is not one field in the center because the board has an even number of rows and columns. Therefore the top left field of these four center fields is selected.
+[since v2.0.0] `Home` selects the field in the center. Actually, there is not one field in the center because the board has an even number of rows and columns. Therefore the top left field of these four center fields is selected. <br>
 [before v2.0.0] `Home` selects the start field (a field with the object `0` = `48`) if existing or the field in the top left corner.
 
 
