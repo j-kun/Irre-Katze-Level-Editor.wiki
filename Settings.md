@@ -27,7 +27,8 @@ There are settings of the following data types:
 * width: an integer number of characters
 * [format string](https://docs.python.org/3.4/library/string.html#format-string-syntax): a string in which wildcards will be replaced using the [str.format](https://docs.python.org/3.4/library/stdtypes.html#str.format) function.
 * separator string: an arbitrary string which will be used to [join](https://docs.python.org/3.4/library/stdtypes.html#str.join) certain values
-* path: a string representing the path to a file or a directory. On a Windows system a raw string is useful here.
+* path: a string specifying the complete path to a directory (including it's name). On a Windows system a raw string is useful here.
+* filename: a string specifying the name of a file (without the path)
 * command: a tuple or list of strings with the command to be executed as first element and it's arguments following.
   This will be passed (after replacing wildcards) to the [subprocess module](https://docs.python.org/3/library/subprocess.html).
 
@@ -112,34 +113,34 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `overlay-text-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Paths
-* `path-export-directory` [new in v2.0.0, previously `export-default-directory`]
-* `path-export-filename` [new in v2.0.0, previously `export-default-filename`]
+* `path-export-directory` [new in v2.0.0, previously `export-default-directory`]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `path-export-filename` [new in v2.0.0, previously `export-default-filename`]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `path-open-directory` [new in v2.0.0, previously `open-default-directory`]
-* `path-open-filename` [new in v2.0.0, previously `open-default-filename`]
+* `path-open-directory` [new in v2.0.0, previously `open-default-directory`]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `path-open-filename` [new in v2.0.0, previously `open-default-filename`]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `path-save-directory` [new in v2.0.0, previously `save-default-directory`]
-* `path-save-filename` [new in v2.0.0, previously `save-default-filename`]
+* `path-save-directory` [new in v2.0.0, previously `save-default-directory`]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `path-save-filename` [new in v2.0.0, previously `save-default-filename`]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Statusbar
 ### Selection Information
-* `statusbar-selection-info-format` [new in v2.0.0]
-* `statusbar-selection-info-property-format` [new in v2.0.0]
-* `statusbar-selection-info-property-separator` [new in v2.0.0]
+* `statusbar-selection-info-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `statusbar-selection-info-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `statusbar-selection-info-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `statusbar-selection-info-tooltip-always` [new in v2.0.0]
+* `statusbar-selection-info-tooltip-always` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `statusbar-selection-info-tooltip-format` [new in v2.0.0]
-* `statusbar-selection-info-tooltip-property-format` [new in v2.0.0]
-* `statusbar-selection-info-tooltip-property-separator` [new in v2.0.0]
+* `statusbar-selection-info-tooltip-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `statusbar-selection-info-tooltip-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `statusbar-selection-info-tooltip-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Update Settings
-* `update-settings` [since v1.0.0]
+* `update-settings` [since v1.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## View
-* `view-movability-indicators` [since v1.0.0]
-* `width-notes` [since v1.0.0]
-* `width-selection-info` [since v1.0.0]
+* `view-movability-indicators` [since v1.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `width-notes` [since v1.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `width-selection-info` [since v1.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 
 # Outdated Settings
