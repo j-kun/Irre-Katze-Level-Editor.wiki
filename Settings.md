@@ -130,3 +130,23 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `view-movability-indicators`
 * `width-notes`
 * `width-selection-info`
+
+
+# Outdated Settings
+The following settings are no longer supported and are ignored if they occur in a config file:
+
+ * `auto-trigger-sanity-check` [v1.0.0&ndash;v2.0.0] <br>
+   renamed to `check-on-change-if-log-is-opened`
+
+ * `export-default-directory` [v1.0.0&ndash;v2.0.0] <br>
+   renamed to `path-export-directory`
+ * `export-default-filename` [v1.0.0&ndash;v2.0.0] <br>
+   renamed to `path-export-filename`
+
+ * `open-default-directory` [v1.0.0&ndash;v2.0.0] <br>
+   renamed to `path-open-directory`
+ * `open-default-filename` [v1.0.0&ndash;v2.0.0] <br>
+   renamed to `path-open-filename`
+
+ * `save-default-directory` [v1.0.0&ndash;v2.0.0] <br>
+   renamed to `path-save-directory`
