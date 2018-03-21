@@ -150,3 +150,5 @@ The following settings are no longer supported and are ignored if they occur in 
 
  * `save-default-directory` [v1.0.0&ndash;v2.0.0] <br>
    renamed to `path-save-directory`
+ * `save-default-filename` [v1.0.0&ndash;v2.0.0] <br>
+   renamed to `path-save-filename`
