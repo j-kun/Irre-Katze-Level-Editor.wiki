@@ -47,8 +47,11 @@ After selecting the fields where the object shall be removed either insert an em
 
 ## Moving Objects
 This editor is intended to be used mainly via the keyboard. Therefore drag and drop is *not* implemented but it is possible to move the objects on the currently selected fields with the arrow keys using one of the two following modifieres:
-* `Alt` swaps the fields.
-* `Shift + Alt` moves the selected fields, overwriting the destination fields.
+* `Alt` swaps the fields. 
+This is useful for moving an object *inside of* a wall.
+
+* `Shift + Alt` [new in v2.0.0] moves the selected fields, overwriting the destination fields. Before overwriting the destination field, however, the object is saved in a buffer and restored when moving the field further. The buffer is cleared after changes (except for moving fields) or before moving fields other than those which have been moved the last time.
+This is useful for moving an object *through* a wall.
 
 ## Properties of the objects
 > WARNING: these may be spoilers. An important part of the game is experimenting with the objects to learn how they behave.
