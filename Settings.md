@@ -41,87 +41,89 @@ Currently the following settings are supported (ordered alphabetically, as they 
 
 ## Colors
 ### Background Colors
-* `color-background`
-* `color-background-active`
-* `color-background-command-entry`
-* `color-background-notes`
-* `color-background-selected`
-* `color-background-solution-selection`
+* `color-background` [new in v2.0.0]
+* `color-background-active` [new in v2.0.0]
+* `color-background-command-entry` [new in v2.0.0]
+* `color-background-notes` [new in v2.0.0]
+* `color-background-selected` [new in v2.0.0]
+* `color-background-solution-selection` [new in v2.0.0]
 
 ### Border/Highlight Ring Colors
-* `color-border-highlight`
-* `color-border-solution-selection`
+* `color-border-highlight` [new in v2.0.0]
+* `color-border-solution-selection` [new in v2.0.0]
 
 ### Foreground/Text Colors
-* `color-text`
-* `color-text-active`
-* `color-text-command-entry`
-* `color-text-entry`
-* `color-text-log-error`
-* `color-text-log-success`
-* `color-text-log-warning`
-* `color-text-notes`
-* `color-text-selected`
+* `color-text` [new in v2.0.0]
+* `color-text-active` [new in v2.0.0]
+* `color-text-command-entry` [new in v2.0.0]
+* `color-text-entry` [new in v2.0.0]
+* `color-text-log-error` [new in v2.0.0]
+* `color-text-log-success` [new in v2.0.0]
+* `color-text-log-warning` [new in v2.0.0]
+* `color-text-notes` [new in v2.0.0]
+* `color-text-selected` [new in v2.0.0]
 
-* `color-text-solution-coordinate`
-* `color-text-solution-coordinate-invalid`
-* `color-text-solution-coordinate-invalid-selected`
-* `color-text-solution-coordinate-selected`
+* `color-text-solution-coordinate` [new in v2.0.0]
+* `color-text-solution-coordinate-invalid` [new in v2.0.0]
+* `color-text-solution-coordinate-invalid-selected` [new in v2.0.0]
+* `color-text-solution-coordinate-selected` [new in v2.0.0]
 
 ## Commands to Open Settings
-* `command-open-settings-linux`
-* `command-open-settings-mac`
-* `command-open-settings-windows`
+* `command-open-settings-linux` [new in v2.0.0]
+* `command-open-settings-mac` [new in v2.0.0]
+* `command-open-settings-windows` [new in v2.0.0]
 
 ## Cursor Appearance
-* `cursor-is-overlay-text-background-color-dominant`
-* `cursor-is-overlay-text-background-stipple-dominant`
-* `cursor-is-overlay-text-color-dominant`
+* `cursor-is-overlay-text-background-color-dominant` [new in v2.0.0]
+* `cursor-is-overlay-text-background-stipple-dominant` [new in v2.0.0]
+* `cursor-is-overlay-text-color-dominant` [new in v2.0.0]
 
-* `cursor-last-border-color`
-* `cursor-last-border-width`
-* `cursor-last-fill-color`
-* `cursor-last-fill-stipple`
+* `cursor-last-border-color` [new in v2.0.0]
+* `cursor-last-border-width` [new in v2.0.0]
+* `cursor-last-fill-color` [new in v2.0.0]
+* `cursor-last-fill-stipple` [new in v2.0.0]
 
-* `cursor-normal-border-color`
-* `cursor-normal-border-width`
-* `cursor-normal-fill-color`
-* `cursor-normal-fill-stipple`
+* `cursor-normal-border-color` [new in v2.0.0]
+* `cursor-normal-border-width` [new in v2.0.0]
+* `cursor-normal-fill-color` [new in v2.0.0]
+* `cursor-normal-fill-stipple` [new in v2.0.0]
 
-* `cursor-virtual-border-color`
-* `cursor-virtual-border-width`
-* `cursor-virtual-fill-color`
-* `cursor-virtual-fill-stipple`
+* `cursor-virtual-border-color` [new in v2.0.0]
+* `cursor-virtual-border-width` [new in v2.0.0]
+* `cursor-virtual-fill-color` [new in v2.0.0]
+* `cursor-virtual-fill-stipple` [new in v2.0.0]
 
 ## Ribbon Tooltips
-* `object-description-format`
-* `object-description-property-format`
-* `object-description-property-separator`
+* `object-description-format` [new in v2.0.0]
+* `object-description-property-format` [new in v2.0.0]
+* `object-description-property-separator` [new in v2.0.0]
 
 ## Hints
-* `overlay-text-background-color`
-* `overlay-text-background-stipple`
-* `overlay-text-color`
+* `overlay-text-background-color` [new in v2.0.0]
+* `overlay-text-background-stipple` [new in v2.0.0]
+* `overlay-text-color` [new in v2.0.0]
 
 ## Paths
-* `path-export-directory`
-* `path-export-filename`
-* `path-open-directory`
-* `path-open-filename`
-* `path-save-directory`
-* `path-save-filename`
+* `path-export-directory` [new in v2.0.0, previously `export-default-directory`]
+* `path-export-filename` [new in v2.0.0, previously `export-default-filename`]
+
+* `path-open-directory` [new in v2.0.0, previously `open-default-directory`]
+* `path-open-filename` [new in v2.0.0, previously `open-default-filename`]
+
+* `path-save-directory` [new in v2.0.0, previously `save-default-directory`]
+* `path-save-filename` [new in v2.0.0, previously `save-default-filename`]
 
 ## Statusbar
 ### Selection Information
-* `statusbar-selection-info-format`
-* `statusbar-selection-info-property-format`
-* `statusbar-selection-info-property-separator`
+* `statusbar-selection-info-format` [new in v2.0.0]
+* `statusbar-selection-info-property-format` [new in v2.0.0]
+* `statusbar-selection-info-property-separator` [new in v2.0.0]
 
-* `statusbar-selection-info-tooltip-always`
+* `statusbar-selection-info-tooltip-always` [new in v2.0.0]
 
-* `statusbar-selection-info-tooltip-format`
-* `statusbar-selection-info-tooltip-property-format`
-* `statusbar-selection-info-tooltip-property-separator`
+* `statusbar-selection-info-tooltip-format` [new in v2.0.0]
+* `statusbar-selection-info-tooltip-property-format` [new in v2.0.0]
+* `statusbar-selection-info-tooltip-property-separator` [new in v2.0.0]
 
 ## Update Settings
 * `update-settings` [since v1.0.0]
