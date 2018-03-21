@@ -14,7 +14,7 @@ If you choose "Yes" changes made in the level editor are saved, overwriting chan
 This implies that when new settings are introduced they will automatically be added to your settings file (if `update-settings` is set to `True`) but when key of a setting is changed the outdated key will *not* be removed automatically. A non-existing setting does not cause any harm other than confusion and a waste of memory.
 
 
-# Datatypes
+## Datatypes
 There are settings of the following data types:
 * **bool**: either `True` or `False`
 * **color**: a string (in either single or double quotes) or `None`.
@@ -34,10 +34,10 @@ There are settings of the following data types:
 
 
 
-# Settings
+## Settings
 Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
 
-## Sanity Check Related Settings
+### Sanity Check Related Settings
 * `check-after-save` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `check-after-save-as` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `check-after-save-copy` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
@@ -48,8 +48,8 @@ Currently the following settings are supported (ordered alphabetically, as they 
 
 * `check-on-change-if-log-is-opened` [new in v2.0.0, previously `auto-trigger-sanity-check`]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Colors
-### Background Colors
+### Colors
+#### Background Colors
 * `color-background` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `color-background-active` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `color-background-command-entry` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
@@ -57,11 +57,11 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `color-background-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `color-background-solution-selection` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-### Border/Highlight Ring Colors
+#### Border/Highlight Ring Colors
 * `color-border-highlight` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `color-border-solution-selection` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-### Foreground/Text Colors
+#### Foreground/Text Colors
 * `color-text` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `color-text-active` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `color-text-command-entry` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
@@ -77,12 +77,12 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `color-text-solution-coordinate-invalid-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `color-text-solution-coordinate-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Commands to Open Settings
+### Commands to Open Settings
 * `command-open-settings-linux` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `command-open-settings-mac` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `command-open-settings-windows` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Cursor Appearance
+### Cursor Appearance
 * `cursor-is-overlay-text-background-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-is-overlay-text-background-stipple-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-is-overlay-text-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
@@ -102,17 +102,17 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `cursor-virtual-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-virtual-fill-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Ribbon Tooltips
+### Ribbon Tooltips
 * `object-description-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `object-description-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `object-description-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Hints
+### Hints
 * `overlay-text-background-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `overlay-text-background-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `overlay-text-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Paths
+### Paths
 * `path-export-directory` [new in v2.0.0, previously `export-default-directory`]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `path-export-filename` [new in v2.0.0, previously `export-default-filename`]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
@@ -122,8 +122,8 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `path-save-directory` [new in v2.0.0, previously `save-default-directory`]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `path-save-filename` [new in v2.0.0, previously `save-default-filename`]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Statusbar
-### Selection Information
+### Statusbar
+#### Selection Information
 * `statusbar-selection-info-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `statusbar-selection-info-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `statusbar-selection-info-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
@@ -134,16 +134,16 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `statusbar-selection-info-tooltip-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `statusbar-selection-info-tooltip-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## Update Settings
+### Update Settings
 * `update-settings` [since v1.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-## View
+### View
 * `view-movability-indicators` [since v1.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `width-notes` [since v1.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `width-selection-info` [since v1.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 
-# Outdated Settings
+## Outdated Settings
 The following settings are no longer supported and are ignored if they occur in a config file:
 
  * `auto-trigger-sanity-check` [v1.0.0&ndash;v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
