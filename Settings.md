@@ -31,13 +31,13 @@ There are settings of the following data types:
 Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
 
 ## Sanity Check Related Settings
-* `check-after-save`
-* `check-after-save-as`
-* `check-after-save-copy`
-* `check-and-ask-if-wrong-before-save`
-* `check-and-ask-if-wrong-before-save-as`
-* `check-and-ask-if-wrong-before-save-copy`
-* `check-on-change-if-log-is-opened`
+* `check-after-save` [new in v1.2.0]
+* `check-after-save-as` [new in v1.2.0]
+* `check-after-save-copy` [new in v1.2.0]
+* `check-and-ask-if-wrong-before-save` [new in v1.2.0]
+* `check-and-ask-if-wrong-before-save-as` [new in v1.2.0]
+* `check-and-ask-if-wrong-before-save-copy` [new in v1.2.0]
+* `check-on-change-if-log-is-opened` [new in v2.0.0, previously `auto-trigger-sanity-check`]
 
 ## Colors
 ### Background Colors
@@ -124,12 +124,12 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `statusbar-selection-info-tooltip-property-separator`
 
 ## Update Settings
-* `update-settings`
+* `update-settings` [since v1.0.0]
 
 ## View
-* `view-movability-indicators`
-* `width-notes`
-* `width-selection-info`
+* `view-movability-indicators` [since v1.0.0]
+* `width-notes` [since v1.0.0]
+* `width-selection-info` [since v1.0.0]
 
 
 # Outdated Settings
