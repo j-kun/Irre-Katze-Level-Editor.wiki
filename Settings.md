@@ -2,7 +2,7 @@ The level editor is becoming increasingly customizable.
 The settings can be changed in a configuration file which can be opened from within the running level editor by clicking Edit > Settings.
 
 The configuration file is a python script defining a dict called `settings`.
-If your system is configured to execute python scripts instead of editing them you need to open the config file manually and change the [command used to open the file](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#commands-to-open-settings). For example, if you want the settings file to be opened in notepad on a Windows system, set `command-open-settings-windows` to `('notepad', '{filepath}')`, if you want the settings file to be opened in gedit on a Linux system set `command-open-settings-linux` to `('gedit', '{filepath}')`.
+If your system is configured to execute python scripts instead of editing them you need to open the config file manually and change the [command used to open the file](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#commands-to-open-settings). For example, if you want the settings file to be opened in Notepad on a Windows system, set `command-open-settings-windows` to `('notepad', '{filepath}')`, if you want the settings file to be opened in Gedit on a Linux system set `command-open-settings-linux` to `('gedit', '{filepath}')`.
 
 The config file is called `settings.py`. If you have the [appdirs](https://pypi.python.org/pypi/appdirs/1.2.0) module installed the config file will be created in the system specific standard location. Otherwise it will be located in the directory `py/config` (relative to the level editor's root directory).
 
@@ -78,6 +78,8 @@ Currently the following settings are supported (ordered alphabetically, as they 
 * `color-text-solution-coordinate-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ### Commands to Open Settings
+There are different settings for different systems how to open the config file so that the same config file can easily be shared across different platforms.
+In each of the arguments the wildcard `{filepath}` will be replaced by the path to the settings file.
 * `command-open-settings-linux` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `command-open-settings-mac` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `command-open-settings-windows` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
