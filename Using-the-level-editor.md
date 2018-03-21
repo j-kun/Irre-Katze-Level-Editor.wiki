@@ -17,7 +17,7 @@ With the keyboard you can select a field or move the current selection using the
 - `Control`: [since v2.0.0] create (if not existing) or move (if existing) a virtual cursor which can be used to select several non-adjacent fields. When releasing the `Control` button the virtual cursor will be replaced by a new real cursor. You can cancel selecting a field with a virtual cursor by pressing `Escape` before releasing the `Control` button. <br>
 [before 2.0.0] move the selection (the cursors, not the fields) as far as possible in that direction
 
-[since v2.0.0] You can press `End` before using the arrow keys (with any of the modifiers) to move or extend the selection as far as possible in the specified direction. <br>
+[since v2.0.0] You can press `End` before using the arrow keys (with any of the modifiers) to move or extend the selection as far as possible in the specified direction. (Similar to an empty Excel sheet.) <br>
 [before v2.0.0] `End` selects the end field (a field with the object `[` = `91`) if existing or the field in the bottom right corner.
 
 [since v2.0.0] `Home` selects the field in the center. Actually, there is not one field in the center because the board has an even number of rows and columns. Therefore the top left field of these four center fields is selected. <br>
@@ -44,6 +44,11 @@ Below each object (in the menu) is a number or a symbol (you can switch which is
 
 ## Deleting objects
 After selecting the fields where the object shall be removed either insert an empty field (`!` = `33`) or press `Delete`.
+
+## Moving Objects
+This editor is intended to be used mainly via the keyboard. Therefore drag and drop is *not* implemented but it is possible to move the objects on the currently selected fields with the arrow keys using one of the two following modifieres:
+* `Alt` swaps the fields.
+* `Shift + Alt` moves the selected fields, overwriting the destination fields.
 
 ## Properties of the objects
 > WARNING: these may be spoilers. An important part of the game is experimenting with the objects to learn how they behave.
