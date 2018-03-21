@@ -14,7 +14,8 @@ You can select a field with the mouse by clicking on it, optionally using the fo
 With the keyboard you can select a field or move the current selection using the arrow keys, optionally using the following modifiers:
 - `Shift`: select a range of fields starting from the most recently selected field
 - `Shift+Control`: select a range of fields starting from each selected field
-- `Control`: move the selection (the cursors, not the fields) as far as possible in that direction
+- `Control`: [since v2.0.0] create (if not existing) or move (if existing) a virtual cursor which can be used to select several non-adjacent fields. When releasing the `Control` button the virtual cursor will be replaced by a new real cursor. You can cancel with `Escape` selecting a field with a virtual cursor by pressing `Escape` before releasing the `Control` key. <br>
+[before 2.0.0] move the selection (the cursors, not the fields) as far as possible in that direction
 
 ## Inserting Objects
 After selecting the fields where an object shall be inserted, insert the object by either clicking on the object in the menu at the top of the window or via the keyboard (see below).
