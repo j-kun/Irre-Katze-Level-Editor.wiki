@@ -13,95 +13,103 @@ If you choose "Yes" changes made in the level editor are saved, overwriting chan
 
 This implies that when new settings are introduced they will automatically be added to your settings file (if `update-settings` is set to `True`) but when key of a setting is changed the outdated key will *not* be removed automatically. A non-existing setting does not cause any harm other than confusion and a waste of memory.
 
+
 # Datatypes
 There are settings of the following data types:
 * bool: either `True` or `False`
 * color: a string (in either single or double quotes) or `None`.
   If it is a string it can be a [hexadecimal representation](http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/colors.html) or a predefined name. Some predefined names are shown [here](https://wiki.tcl.tk/37701), [this link](https://www.tcl.tk/man/tcl/TkCmd/colors.htm) provides a longer list with the corresponding RGB values.
   If it is `None` some value will be picked for you. Either a (system specific) default or the value of a related setting is inherited.
+* stipple: a string representing a [Tkinter Bitmap](http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/bitmaps.html) used to stipple a fill color. <br>
+  usually one of `'gray75'`, `'gray50'`, `'gray25'`, `'gray12'`, `''` <br>
+  technically `'error'`, `'hourglass'`, `'info'`, `'questhead'`, `'question'`, `'warning'` are also possible
 * width: an integer number of characters
 * line width: an integer number of pixels
 * [format string](https://docs.python.org/3.4/library/string.html#format-string-syntax): a string in which wildcards will be replaced using the [str.format](https://docs.python.org/3.4/library/stdtypes.html#str.format) function.
-* separator: an arbitrary string which will be used to [join](https://docs.python.org/3.4/library/stdtypes.html#str.join) certain values
+* separator string: an arbitrary string which will be used to [join](https://docs.python.org/3.4/library/stdtypes.html#str.join) certain values
 * path: a string representing the path to a file or a directory. On a Windows system a raw string is useful here.
 * command: a tuple or list of strings with the command to be executed as first element and it's arguments following.
   This will be passed (after replacing wildcards) to the [subprocess module](https://docs.python.org/3/library/subprocess.html).
+
+
 
 # Settings
 Currently the following settings are supported (ordered alphabetically, as they are in the automatically created config file):
 
 ## Sanity Check Related Settings
-* `check-after-save` [new in v1.2.0]
-* `check-after-save-as` [new in v1.2.0]
-* `check-after-save-copy` [new in v1.2.0]
-* `check-and-ask-if-wrong-before-save` [new in v1.2.0]
-* `check-and-ask-if-wrong-before-save-as` [new in v1.2.0]
-* `check-and-ask-if-wrong-before-save-copy` [new in v1.2.0]
-* `check-on-change-if-log-is-opened` [new in v2.0.0, previously `auto-trigger-sanity-check`]
+* `check-after-save` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `check-after-save-as` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `check-after-save-copy` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+
+* `check-and-ask-if-wrong-before-save` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `check-and-ask-if-wrong-before-save-as` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `check-and-ask-if-wrong-before-save-copy` [new in v1.2.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+
+* `check-on-change-if-log-is-opened` [new in v2.0.0, previously `auto-trigger-sanity-check`]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Colors
 ### Background Colors
-* `color-background` [new in v2.0.0]
-* `color-background-active` [new in v2.0.0]
-* `color-background-command-entry` [new in v2.0.0]
-* `color-background-notes` [new in v2.0.0]
-* `color-background-selected` [new in v2.0.0]
-* `color-background-solution-selection` [new in v2.0.0]
+* `color-background` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-background-active` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-background-command-entry` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-background-notes` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-background-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-background-solution-selection` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ### Border/Highlight Ring Colors
-* `color-border-highlight` [new in v2.0.0]
-* `color-border-solution-selection` [new in v2.0.0]
+* `color-border-highlight` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-border-solution-selection` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ### Foreground/Text Colors
-* `color-text` [new in v2.0.0]
-* `color-text-active` [new in v2.0.0]
-* `color-text-command-entry` [new in v2.0.0]
-* `color-text-entry` [new in v2.0.0]
-* `color-text-log-error` [new in v2.0.0]
-* `color-text-log-success` [new in v2.0.0]
-* `color-text-log-warning` [new in v2.0.0]
-* `color-text-notes` [new in v2.0.0]
-* `color-text-selected` [new in v2.0.0]
+* `color-text` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-active` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-command-entry` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-entry` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-log-error` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-log-success` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-log-warning` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-notes` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `color-text-solution-coordinate` [new in v2.0.0]
-* `color-text-solution-coordinate-invalid` [new in v2.0.0]
-* `color-text-solution-coordinate-invalid-selected` [new in v2.0.0]
-* `color-text-solution-coordinate-selected` [new in v2.0.0]
+* `color-text-solution-coordinate` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-solution-coordinate-invalid` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-solution-coordinate-invalid-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `color-text-solution-coordinate-selected` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Commands to Open Settings
-* `command-open-settings-linux` [new in v2.0.0]
-* `command-open-settings-mac` [new in v2.0.0]
-* `command-open-settings-windows` [new in v2.0.0]
+* `command-open-settings-linux` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `command-open-settings-mac` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `command-open-settings-windows` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Cursor Appearance
-* `cursor-is-overlay-text-background-color-dominant` [new in v2.0.0]
-* `cursor-is-overlay-text-background-stipple-dominant` [new in v2.0.0]
-* `cursor-is-overlay-text-color-dominant` [new in v2.0.0]
+* `cursor-is-overlay-text-background-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-is-overlay-text-background-stipple-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-is-overlay-text-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `cursor-last-border-color` [new in v2.0.0]
-* `cursor-last-border-width` [new in v2.0.0]
-* `cursor-last-fill-color` [new in v2.0.0]
-* `cursor-last-fill-stipple` [new in v2.0.0]
+* `cursor-last-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-last-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-last-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-last-fill-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `cursor-normal-border-color` [new in v2.0.0]
-* `cursor-normal-border-width` [new in v2.0.0]
-* `cursor-normal-fill-color` [new in v2.0.0]
-* `cursor-normal-fill-stipple` [new in v2.0.0]
+* `cursor-normal-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-normal-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-normal-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-normal-fill-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `cursor-virtual-border-color` [new in v2.0.0]
-* `cursor-virtual-border-width` [new in v2.0.0]
-* `cursor-virtual-fill-color` [new in v2.0.0]
-* `cursor-virtual-fill-stipple` [new in v2.0.0]
+* `cursor-virtual-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-virtual-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-virtual-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `cursor-virtual-fill-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Ribbon Tooltips
-* `object-description-format` [new in v2.0.0]
-* `object-description-property-format` [new in v2.0.0]
-* `object-description-property-separator` [new in v2.0.0]
+* `object-description-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `object-description-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `object-description-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Hints
-* `overlay-text-background-color` [new in v2.0.0]
-* `overlay-text-background-stipple` [new in v2.0.0]
-* `overlay-text-color` [new in v2.0.0]
+* `overlay-text-background-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `overlay-text-background-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `overlay-text-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ## Paths
 * `path-export-directory` [new in v2.0.0, previously `export-default-directory`]
