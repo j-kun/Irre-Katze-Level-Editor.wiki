@@ -9,3 +9,5 @@
 * [Customizing the level editor](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings)
 
 * [Playing your own level](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Playing-your-own-level)
+
+* [License](https://github.com/j-kun/Irre-Katze-Level-Editor/blob/master/LICENSE.md)
