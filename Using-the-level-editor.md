@@ -50,7 +50,7 @@ This editor is intended to be used mainly via the keyboard. Therefore drag and d
 * `Alt` swaps the fields. 
 This is useful for moving an object *inside of* a wall.
 
-* `Shift + Alt` [new in v2.0.0] moves the selected fields, overwriting the destination fields. Before overwriting the destination field, however, the object is saved in a buffer and restored when moving the field further. The buffer is cleared after changes (except for moving fields) or before moving fields other than those which have been moved the last time.
+* `Alt + Shift` [new in v2.0.0] moves the selected fields, overwriting the destination fields. Before overwriting the destination field, however, the object is saved in a buffer and restored when moving the field further. The buffer is cleared after changes (except for moving fields) or before moving fields other than those which have been moved the last time.
 This is useful for moving an object *through* a wall.
 
 Both methods are equivalent when moving objects across empty fields.
