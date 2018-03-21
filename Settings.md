@@ -146,20 +146,20 @@ Currently the following settings are supported (ordered alphabetically, as they 
 # Outdated Settings
 The following settings are no longer supported and are ignored if they occur in a config file:
 
- * `auto-trigger-sanity-check` [v1.0.0&ndash;v2.0.0] <br>
+ * `auto-trigger-sanity-check` [v1.0.0&ndash;v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `check-on-change-if-log-is-opened`
 
- * `export-default-directory` [v1.0.0&ndash;v2.0.0] <br>
+ * `export-default-directory` [v1.0.0&ndash;v2.0.0]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `path-export-directory`
- * `export-default-filename` [v1.0.0&ndash;v2.0.0] <br>
+ * `export-default-filename` [v1.0.0&ndash;v2.0.0]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `path-export-filename`
 
- * `open-default-directory` [v1.0.0&ndash;v2.0.0] <br>
+ * `open-default-directory` [v1.0.0&ndash;v2.0.0]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `path-open-directory`
- * `open-default-filename` [v1.0.0&ndash;v2.0.0] <br>
+ * `open-default-filename` [v1.0.0&ndash;v2.0.0]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `path-open-filename`
 
- * `save-default-directory` [v1.0.0&ndash;v2.0.0] <br>
+ * `save-default-directory` [v1.0.0&ndash;v2.0.0]&emsp;[type: path](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `path-save-directory`
- * `save-default-filename` [v1.0.0&ndash;v2.0.0] <br>
+ * `save-default-filename` [v1.0.0&ndash;v2.0.0]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `path-save-filename`
