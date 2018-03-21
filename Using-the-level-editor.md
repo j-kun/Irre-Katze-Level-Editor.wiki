@@ -18,10 +18,10 @@ With the keyboard you can select a field or move the current selection using the
 [before 2.0.0] move the selection (the cursors, not the fields) as far as possible in that direction
 
 [since v2.0.0] You can press `End` before using the arrow keys (with any of the modifiers) to move or extend the selection as far as possible in the specified direction.
-[before v2.0.0] `End` selects the end field (a field with the object 91 ([)) if existing or the field in the bottom right corner.
+[before v2.0.0] `End` selects the end field (a field with the object `[` = `91`) if existing or the field in the bottom right corner.
 
 [since v2.0.0] `Home` selects the field in the center. Actually, there is not one field in the center because the board has an even number of rows and columns. Therefore the top left field of these four center fields is selected.
-[before v2.0.0] `Home` selects the start field (a field with the object 48 (0)) if existing or the field in the top left corner.
+[before v2.0.0] `Home` selects the start field (a field with the object `0` = `48`) if existing or the field in the top left corner.
 
 
 ## Inserting Objects
