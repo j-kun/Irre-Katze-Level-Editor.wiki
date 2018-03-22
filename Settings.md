@@ -154,8 +154,10 @@ The following settings control the appearance of these overlays.
 ### View
 * `view-movability-indicators` [since v1.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `width-notes` [since v1.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
-* `width-statusbar-author` [since v2.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
-* `width-statusbar-selection-info` [since v2.0.0, previously `width-selection-info`]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `width-statusbar-author` [since v2.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)<br>
+   the number of characters the author name may be long until it is truncated
+* `width-statusbar-selection-info` [since v2.0.0, previously `width-selection-info`]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)<br>
+   the number of characters the properties description of the selected object may be long until it is truncated
 
 
 ## Outdated Settings
