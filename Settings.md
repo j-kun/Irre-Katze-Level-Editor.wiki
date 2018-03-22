@@ -90,7 +90,7 @@ In each of the arguments the wildcard `{filepath}` will be replaced by the path 
 * `cursor-is-overlay-text-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 #### Last Cursor
-The last cursor is of special importance, for example because it is the field where the selection extended when pressing Shift + Arrow, it is the field where a new virtual cursor will start when pressing Control + Arrow and it is the selection which will remain when pressing Escape. Therefore it's appearance can be chosen independently of the other cursors.
+The last cursor is of special importance, for example because it is the field where the selection is extended when pressing Shift + Arrow, it is the field where a new virtual cursor will start when pressing Control + Arrow and it is the selection which will remain when pressing Escape. Therefore it's appearance can be chosen independently of the other cursors.
 * `cursor-last-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-last-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-last-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
