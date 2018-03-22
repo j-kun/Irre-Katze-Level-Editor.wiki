@@ -89,16 +89,22 @@ In each of the arguments the wildcard `{filepath}` will be replaced by the path 
 * `cursor-is-overlay-text-background-stipple-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-is-overlay-text-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
+#### Last Cursor
+The last cursor is of special importance, for example because it is the field where the selection extended when pressing Shift + Arrow, it is the field where a new virtual cursor will start when pressing Control + Arrow and it is the selection which will remain when pressing Escape. Therefore it's appearance can be chosen independently of the other cursors.
 * `cursor-last-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-last-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-last-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-last-fill-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
+#### Normal Cursors
+When several fields are selected these settings control the appearance of all cursors other than the most recently added cursor. If there is only one cursor it's appearance is controlled by the settings for the last cursor, not these settings.
 * `cursor-normal-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-normal-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-normal-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-normal-fill-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
+#### Virtual Cursor
+The virtual cursor is what appears when pressing `Control + Arrow`. It can be used to select non-adjacent fields.
 * `cursor-virtual-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-virtual-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-virtual-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
