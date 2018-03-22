@@ -85,6 +85,8 @@ In each of the arguments the wildcard `{filepath}` will be replaced by the path 
 * `command-open-settings-windows` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ### Cursor Appearance
+
+When pressing `F4` the order of cursors is displayed. The following settings control whether in this case the settings for the cursors or the [`overlay-text`-settings](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#hints) should be in effect.
 * `cursor-is-overlay-text-background-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-is-overlay-text-background-stipple-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-is-overlay-text-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
