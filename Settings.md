@@ -85,8 +85,8 @@ In each of the arguments the wildcard `{filepath}` will be replaced by the path 
 * `command-open-settings-windows` [new in v2.0.0]&emsp;[type: command](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ### Cursor Appearance
-
-When pressing `F4` the order of cursors is displayed. The following settings control whether in this case the settings for the cursors or the [`overlay-text`-settings](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#hints) should be in effect.
+#### Debug Output
+When pressing `F4` the order of cursors is displayed (mainly for debugging). The following settings control whether in this case the settings for the cursors or the [`overlay-text`-settings](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#hints) should be in effect.
 * `cursor-is-overlay-text-background-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-is-overlay-text-background-stipple-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-is-overlay-text-color-dominant` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
@@ -99,7 +99,7 @@ The last cursor is of special importance, for example because it is the field wh
 * `cursor-last-fill-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 #### Normal Cursors
-When several fields are selected these settings control the appearance of all cursors other than the most recently added cursor. If there is only one cursor it's appearance is controlled by the settings for the last cursor, not these settings.
+When several fields are selected these settings control the appearance of all cursors other than the most recently added cursor. If there is only one cursor it's appearance is controlled by the settings for the last cursor, not the following settings.
 * `cursor-normal-border-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-normal-border-width` [new in v2.0.0]&emsp;[type: line width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `cursor-normal-fill-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
@@ -118,6 +118,8 @@ The virtual cursor is what appears when pressing `Control + Arrow`. It can be us
 * `object-description-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 ### Hints
+When pressing `F1` or `F2` the object symbols or objects codes of all objects on the board are displayed.
+The following settings control the appearance of these overlays.
 * `overlay-text-background-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `overlay-text-background-stipple` [new in v2.0.0]&emsp;[type: stipple](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `overlay-text-color` [new in v2.0.0]&emsp;[type: color](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
