@@ -154,7 +154,8 @@ The following settings control the appearance of these overlays.
 ### View
 * `view-movability-indicators` [since v1.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `width-notes` [since v1.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
-* `width-selection-info` [since v1.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `width-statusbar-author` [since v2.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
+* `width-statusbar-selection-info` [since v2.0.0, previously `width-selection-info`]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
 
 ## Outdated Settings
@@ -177,3 +178,6 @@ The following settings are no longer supported and are ignored if they occur in 
    renamed to `path-save-directory`
  * `save-default-filename` [v1.0.0&ndash;v2.0.0]&emsp;[type: filename](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
    renamed to `path-save-filename`
+
+* `width-selection-info` [v1.0.0&ndash;v2.0.0]&emsp;[type: width](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
+   renamed to `width-statusbar-selection-info`
