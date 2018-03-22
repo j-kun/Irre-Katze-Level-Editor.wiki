@@ -140,8 +140,10 @@ The following settings control the appearance of these overlays.
 * `statusbar-selection-info-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `statusbar-selection-info-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 
-* `statusbar-selection-info-tooltip-always` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
-
+#### Selection Information Tooltip
+* `statusbar-selection-info-tooltip-always` [new in v2.0.0]&emsp;[type: bool](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes) <br>
+   `True`: If at least one field is selected and the cursor hovers over the selection information on the right side of the statusbar the corresponding tooltip is always displayed. <br>
+   `False`: The tooltip is displayed only if there is not enough space in the statusbar to show the entire selection information.
 * `statusbar-selection-info-tooltip-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `statusbar-selection-info-tooltip-property-format` [new in v2.0.0]&emsp;[type: format string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
 * `statusbar-selection-info-tooltip-property-separator` [new in v2.0.0]&emsp;[type: separator string](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#datatypes)
