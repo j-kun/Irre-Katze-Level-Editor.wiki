@@ -32,9 +32,9 @@ With the keyboard you can select a field or move the current selection using the
 
 `Escape` removes all cursors except for the last if there are several cursors or removes *the* cursor if there is just one. It has no effect if there are no cursors. [since v2.0.0] If there is a virtual cursor it instead removes the virtual cursor.
 
-`Shift + Escape` behaves like `Escape` except that  [since v2.0.0] it removes all cursors except for the *first*.
+`Shift + Escape` [new in v2.0.0] behaves like `Escape` except that it removes all cursors except for the *first*.
 
-`Backspace` [since v2.0.0] removes the last cursor.
+`Backspace` [new in v2.0.0] removes the last cursor.
 
 
 ## Inserting Objects
