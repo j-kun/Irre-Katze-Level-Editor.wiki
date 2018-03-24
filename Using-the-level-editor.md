@@ -29,6 +29,8 @@ With the keyboard you can select a field or move the current selection using the
 
 `Shift + Escape` behaves like `Escape` except that  [since v2.0.0] it removes all cursors except for the *first*.
 
+`Backspace` [since v2.0.0] removes the last cursor.
+
 
 ## Inserting Objects
 After selecting the fields where an object shall be inserted, insert the object by either clicking on the object in the menu at the top of the window or via the keyboard (see below).
