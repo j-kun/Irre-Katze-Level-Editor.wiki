@@ -11,6 +11,8 @@ Sometimes I am talking about "selections" or "selected fields", sometimes I am t
 For each selected field there is exactly one cursor. If no fields are selected there are no cursors.
 Adding a cursor means increasing the number of selected fields, removing a cursor means decreasing the number of selected fields. Moving a cursor means selecting a different field.
 
+[new in v2.0.0] The virtual cursor may point to a selected or an unselected field.
+
 ### Mouse
 You can select a field with the mouse by clicking on it, optionally using the following modifiers:
 - `Shift`: select a 1-dimensional range of fields
