@@ -31,11 +31,11 @@ With the keyboard you can select a field or move the current selection using the
 [before v2.0.0] `Home` selects the start field (a field with the object `0` = `48`) if existing or the field in the top left corner.
 
 
-`Backspace` [new in v2.0.0] removes the last cursor.
+[new in v2.0.0] `Backspace` removes the last cursor.
 
 `Escape` removes all cursors except for the last if there are several cursors or removes *the* cursor if there is just one. It has no effect if there are no cursors. [since v2.0.0] If there is a virtual cursor it instead removes the virtual cursor.
 
-`Shift + Escape` [new in v2.0.0] behaves like `Escape` except that it removes all cursors except for the *first*.
+[new in v2.0.0] `Shift + Escape` behaves like `Escape` except that it removes all cursors except for the *first*.
 
 
 ## Inserting Objects
