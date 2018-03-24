@@ -6,6 +6,11 @@ The default levels which come with the original game are located in the director
 ## Selecting Fields
 To insert an object select one or multiple fields on which the object shall be inserted.
 
+### Terminology
+Sometimes I am talking about "selections" or "selected fields", sometimes I am talking about cursors.
+For each selected field there is exactly one cursor. If no fields are selected there are no cursors.
+Adding a cursor means increasing the number of selected fields, removing a cursor means decreasing the number of selected fields. Moving a cursor means selecting a different field.
+
 ### Mouse
 You can select a field with the mouse by clicking on it, optionally using the following modifiers:
 - `Shift`: select a 1-dimensional range of fields
