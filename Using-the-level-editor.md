@@ -21,7 +21,7 @@ You can select a field with the mouse by clicking on it, optionally using the fo
 With the keyboard you can select a field or move the current selection using the arrow keys, optionally using the following modifiers:
 - `Shift`: select a range of fields starting from the most recently selected field
 - `Shift+Control`: select a range of fields starting from each selected field
-- `Control`: [since v2.0.0] create (if not existing) or move (if existing) a virtual cursor which can be used to select several non-adjacent fields. When releasing the `Control` button the virtual cursor will be replaced by a new real cursor. If the virtual cursor was on a selected field no new cursor will be created but the real cursor on this field will become the last cursor. (In Combination with `Backspace` this behavior can be used to remove an earlier placed cursor.) You can cancel selecting a field with a virtual cursor by pressing `Escape` before releasing the `Control` button. <br>
+- `Control`: [since v2.0.0] create (if not existing) or move (if existing) a virtual cursor which can be used to select several non-adjacent fields. When releasing the `Control` button the virtual cursor will be replaced by a new real cursor. If the virtual cursor was on a selected field no new cursor will be created but the real cursor on this field will become the last cursor. (This behavior can be used to remove an earlier placed cursor with `Backspace`.) You can cancel selecting a field with a virtual cursor by pressing `Escape` before releasing the `Control` button. <br>
 [before 2.0.0] move the selection (the cursors, not the fields) as far as possible in that direction
 
 [since v2.0.0] You can press `End` before using the arrow keys (with any of the modifiers) to move or extend the selection as far as possible in the specified direction. (Similar to an empty Excel sheet.) <br>
@@ -30,11 +30,12 @@ With the keyboard you can select a field or move the current selection using the
 [since v2.0.0] `Home` selects the field in the center. Actually, there is not one field in the center because the board has an even number of rows and columns. Therefore the top left field of these four center fields is selected. <br>
 [before v2.0.0] `Home` selects the start field (a field with the object `0` = `48`) if existing or the field in the top left corner.
 
+
+`Backspace` [new in v2.0.0] removes the last cursor.
+
 `Escape` removes all cursors except for the last if there are several cursors or removes *the* cursor if there is just one. It has no effect if there are no cursors. [since v2.0.0] If there is a virtual cursor it instead removes the virtual cursor.
 
 `Shift + Escape` [new in v2.0.0] behaves like `Escape` except that it removes all cursors except for the *first*.
-
-`Backspace` [new in v2.0.0] removes the last cursor.
 
 
 ## Inserting Objects
