@@ -6,11 +6,13 @@ The default levels which come with the original game are located in the director
 ## Selecting Fields
 To insert an object select one or multiple fields on which the object shall be inserted.
 
+### Mouse
 You can select a field with the mouse by clicking on it, optionally using the following modifiers:
 - `Shift`: select a 1-dimensional range of fields
 - `Shift+Control`: select a 2-dimensional range of fields
 - `Control`: select multiple separate fields
 
+### Keyboard
 With the keyboard you can select a field or move the current selection using the arrow keys, optionally using the following modifiers:
 - `Shift`: select a range of fields starting from the most recently selected field
 - `Shift+Control`: select a range of fields starting from each selected field
@@ -23,6 +25,7 @@ With the keyboard you can select a field or move the current selection using the
 [since v2.0.0] `Home` selects the field in the center. Actually, there is not one field in the center because the board has an even number of rows and columns. Therefore the top left field of these four center fields is selected. <br>
 [before v2.0.0] `Home` selects the start field (a field with the object `0` = `48`) if existing or the field in the top left corner.
 
+`Escape` removes all cursors except for the last if there are several cursors or removes *the* cursor if there is just one. It has no effect if there are no cursors. [since v2.0.0] If there is a virtual cursor it instead removes the virtual cursor.
 
 ## Inserting Objects
 After selecting the fields where an object shall be inserted, insert the object by either clicking on the object in the menu at the top of the window or via the keyboard (see below).
