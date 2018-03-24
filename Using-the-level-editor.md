@@ -125,6 +125,8 @@ Orange are warnings which should *not* be ignored but need not be resolved in al
 
 Please note that this check is *not* almighty. An absence of errors and warnings is *no* guarantee that the level is valid and solvable.
 
+This check is run automatically when saving the level. 
+[New in v1.2.0] You can disable the automatic execution of the sanity check in the [config file](https://github.com/j-kun/Irre-Katze-Level-Editor/wiki/Settings#sanity-check-related-settings).
 
 ## Providing a solution
 Once you have finished the level you can record a solution which can be played in the original game (Helfer > Aufgabe lösen).
